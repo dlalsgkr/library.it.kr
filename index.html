@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>도정기 – 도서관 정보 기술</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #fcfbf9; 
+            color: #4a4a4a; 
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            word-break: keep-all;
+        }
+
+        .serif {
+            font-family: "Noto Serif KR", Georgia, "Times New Roman", serif;
+        }
+
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #e8e4da;
+            padding: 0 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+
+        .header-inner {
+            max-width: 1000px;
+            margin: 0 auto;
+            height: 70px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #6d5d53;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #7a7a7a;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .nav-menu a:hover {
+            color: #6d5d53;
+        }
+        
+        .nav-menu a:focus, .cta-button:focus {
+            outline: 2px solid #6d5d53;
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+
+        .external-icon {
+            width: 14px;
+            height: 14px;
+            opacity: 0.6;
+        }
+        
+        .nav-menu a:hover .external-icon {
+            opacity: 1;
+        }
+
+        .hero-section {
+            background-color: #f0ebe0; 
+            color: #3e3a36; 
+            padding: 100px 20px;
+            text-align: center;
+            flex: 1; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+            color: #5a4a42; 
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.8;
+            margin-bottom: 40px;
+            font-weight: 300;
+            color: #666;
+            letter-spacing: 1px;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 50px auto;
+            opacity: 0.9;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #8d7b68; 
+            color: #fff;
+            padding: 18px 40px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background-color 0.3s, transform 0.2s;
+            box-shadow: 0 4px 10px rgba(141, 123, 104, 0.2);
+        }
+
+        .cta-button:hover {
+            background-color: #7a6a59; 
+            transform: translateY(-2px);
+        }
+
+        footer {
+            background-color: #4a403a; 
+            color: #ccc;
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        
+        footer p {
+            margin: 5px 0;
+            color: #dcdcdc;
+        }
+
+        footer a {
+            color: #dcdcdc;
+            text-decoration: none;
+            border-bottom: 1px solid #777;
+            transition: color 0.3s, border-color 0.3s;
+        }
+
+        footer a:hover, footer a:focus {
+            color: #fff;
+            border-color: #fff;
+            outline: none;
+            border-bottom: 2px solid #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <a href="#" class="logo serif">도정기</a>
+            <nav class="nav-menu">
+                <a href="https://librarian.nl.go.kr/LI/contents/L10101000000.do" target="_blank" rel="noopener noreferrer">
+                    KORMARC
+                    <svg class="external-icon" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                    </svg>
+                </a>
+                <a href="https://www.loc.gov/marc/" target="_blank" rel="noopener noreferrer">
+                    MARC 21
+                    <svg class="external-icon" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                    </svg>
+                </a>
+                <a href="https://www.data4library.kr/" target="_blank" rel="noopener noreferrer">
+                    도서관 정보나루
+                    <svg class="external-icon" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                    </svg>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title serif">도서관 정보 기술</h1>
+            <p class="hero-subtitle serif">Library Information Technology</p>
+            
+            <p class="hero-description serif">
+                기술로 더 멀리, 사람으로 더 가까이
+            </p>
+
+            <a href="https://lis.cnu.ac.kr/" class="cta-button" target="_blank" rel="noopener noreferrer">
+                충남대학교 문헌정보학과 바로가기
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 도정기</p>
+        <p>
+            <a href="https://www.youtube.com/channel/UC7wfioI43AUXHzw7NfUXtbA/" target="_blank" rel="noopener noreferrer">
+                도정기 YouTube 채널
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
